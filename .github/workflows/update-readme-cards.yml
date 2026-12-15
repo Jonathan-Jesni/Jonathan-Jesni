@@ -26,42 +26,6 @@ jobs:
       - name: Prepare output folder
         run: mkdir -p profile
 
-      - name: Generate BandWidth card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: "username=Jonathan-Jesni&repo=BandWidth&theme=tokyonight"
-          path: profile/bandwidth.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate SynthRescue card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: "username=Jonathan-Jesni&repo=SynthRescue&theme=tokyonight"
-          path: profile/synthrescue.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate Modified Double U-Net card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: "username=Jonathan-Jesni&repo=Modified_DoubleUNet_Implementation&theme=tokyonight"
-          path: profile/modified-double-unet.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate Ludex card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: "username=Jonathan-Jesni&repo=Ludex&theme=tokyonight"
-          path: profile/ludex.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
       - name: Generate activity streak
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
@@ -75,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/*.svg
+          git add profile/streak.svg
 
           if git diff --cached --quiet; then
             echo "No card changes."

@@ -1,0 +1,19 @@
+<svg width="400" height="150" viewBox="0 0 400 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">InvoLeaf</title>
+  <desc id="d">A lighter vision transformer that identifies tomato leaf diseases from photos. 99.9% lab accuracy · 25% fewer parameters</desc>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif }
+    .h { font-size: 18px; font-weight: 600; fill: #70a5fd }
+    .b { font-size: 13px; fill: #a9b1d6 }
+    .m { font-size: 13px; font-weight: 600; fill: #38bdae }
+    .s { font-size: 12px; fill: #a9b1d6 }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="149" rx="4.5" fill="#1a1b27" stroke="#414868"/>
+  <text class="h" x="25" y="35">InvoLeaf</text>
+  <text class="b" x="25" y="60">A lighter vision transformer that identifies tomato</text>
+  <text class="b" x="25" y="77">leaf diseases from photos.</text>
+  <text class="m" x="25" y="103">99.9% lab accuracy · 25% fewer parameters</text>
+  <circle cx="31" cy="126" r="6" fill="#3572A5"/>
+  <text class="s" x="43" y="130">Python</text>
+  <text class="s" x="375" y="130" text-anchor="end">Computer Vision</text>
+</svg>

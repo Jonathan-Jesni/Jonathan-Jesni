@@ -3,7 +3,7 @@
 └─$ boot --profile
 
 [✔] Identity: Jonathan Jesni
-[✔] Role: AI / ML / Computer Vision
+[✔] Role: LLM Agents / Deep Learning / CV
 [✔] Status: Building real-world systems
 
 ┌──(system㉿core)-[~/modules]
@@ -20,7 +20,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=AI+%7C+ML+%7C+Computer+Vision;Multi-Agent+LLM+Systems;Building+production+AI+pipelines;System+Status%3A+ONLINE" alt="AI, ML, Computer Vision, and multi-agent systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=LLM+Agents+%7C+Deep+Learning;Computer+Vision;Open+Source+Contributor;System+Status%3A+ONLINE" alt="LLM agents, deep learning, computer vision, and open source" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <code>status: building production AI pipelines &amp; multi-agent systems</code>
+  <code>status: building LLM agents &amp; training deep learning models</code>
 </p>
 
 ---
@@ -37,14 +37,15 @@
 <h2 align="center">🚀 About Me</h2>
 
 <p align="center">
-CS undergrad at IIIT Pune (Class of 2027), building computer vision, deep learning, and multi-agent LLM systems.<br/>
+Final-year Computer Science student at IIIT Pune (Class of 2027), building LLM agents and training deep learning models.<br/>
 <br/>
-<b>96.7% precision</b> on YOLOv8 · <b>~0.85 F1</b> on medical segmentation · <b>5-agent CI/CD pipeline</b> compressing multi-hour PR reviews to ~2 min.<br/>
+<b>34 vs 19</b> failed checkouts recovered against a blind-retry baseline, in simulation<br/>
+<b>~290 training runs</b> testing whether a language model can grow as it learns<br/>
+<b>25% fewer parameters</b> than ViT-B/16 at the same 99.9% lab accuracy<br/>
 <br/>
-I care about the gap most student projects skip, turning a trained model into something that actually<br/>
-serves predictions, behind a real API, in a real pipeline.<br/>
+I measure what I build, including when the answer is no.<br/>
 <br/>
-Open to Junior AI/ML Engineer roles and high-impact internships for 2026/2027.
+Open to AI/ML internships and junior roles.
 </p>
 
 ---
@@ -52,19 +53,19 @@ Open to Junior AI/ML Engineer roles and high-impact internships for 2026/2027.
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,linux,docker,gcp" alt="Python, Java, C++, Git, GitHub, Linux, Docker, and Google Cloud" />
+  <img src="https://skillicons.dev/icons?i=python,ts,java,cpp,pytorch,opencv,fastapi,flask,nextjs,docker,gcp,linux&amp;perline=12" alt="Python, TypeScript, Java, C++, PyTorch, OpenCV, FastAPI, Flask, Next.js, Docker, Google Cloud, and Linux" />
 </p>
 
 <p align="center">
-  <code>AI/ML:</code> PyTorch · TensorFlow · YOLOv8 · LLMs/Generative AI · Agentic AI · Computer Vision
+  <code>AI/ML:</code> LLMs · AI Agents · RAG · LLM Evaluation · Deep Learning · Transformers · Computer Vision · Object Detection
 </p>
 
 <p align="center">
-  <code>Tools &amp; MLOps:</code> Docker · FastAPI · REST APIs · Google Cloud · CI/CD · SQL · Git · Blender
+  <code>Frameworks:</code> PyTorch · Hugging Face · Scikit-learn · OpenCV · NumPy · Pandas · ChromaDB · FastAPI · Flask · Next.js
 </p>
 
 <p align="center">
-  <code>Frameworks:</code> Flask · OpenCV · NumPy · Pandas · Hugging Face · LangChain
+  <code>Tools:</code> Docker · Google Cloud · GitHub Actions · REST APIs · SQL · pytest · CUDA · ROCm · Blender
 </p>
 
 ---
@@ -72,73 +73,81 @@ Open to Junior AI/ML Engineer roles and high-impact internships for 2026/2027.
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <code>Production systems · CV models · Multi-agent pipelines</code>
+  <code>LLM agents · Deep learning · Computer vision</code>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Jonathan-Jesni/Recoup">
+    <img width="400" src="./profile/recoup.svg" alt="Recoup: 34 vs 19 recovered against blind retries (simulated)" />
+  </a>
   <a href="https://github.com/Jonathan-Jesni/BandWidth">
-    <img width="400" src="./profile/bandwidth.svg" alt="BandWidth project card" />
-  </a>
-  <a href="https://github.com/Jonathan-Jesni/SynthRescue">
-    <img width="400" src="./profile/synthrescue.svg" alt="SynthRescue project card" />
+    <img width="400" src="./profile/bandwidth.svg" alt="BandWidth: Pushed fixes to 20 of 30 test PRs" />
   </a>
 </p>
-
-<br/>
 
 <p align="center">
-  <a href="https://github.com/Jonathan-Jesni/Modified_DoubleUNet_Implementation">
-    <img width="400" src="./profile/modified-double-unet.svg" alt="Modified Double U-Net project card" />
+  <a href="https://github.com/Jonathan-Jesni/neuro-genesis-engine">
+    <img width="400" src="./profile/neuro-genesis.svg" alt="Neuro-Genesis Engine: ~290 training runs · 162/162 shifts detected" />
   </a>
-  <a href="https://github.com/Jonathan-Jesni/Ludex">
-    <img width="400" src="./profile/ludex.svg" alt="Ludex project card" />
+  <a href="https://github.com/Jonathan-Jesni/InvoLeaf">
+    <img width="400" src="./profile/involeaf.svg" alt="InvoLeaf: 99.9% lab accuracy · 25% fewer parameters" />
   </a>
 </p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/Jonathan-Jesni/SynthRescue">
+    <img width="400" src="./profile/synthrescue.svg" alt="SynthRescue: 96.7% precision · ~74% recall" />
+  </a>
+  <a href="https://github.com/Jonathan-Jesni/T-24">
+    <img width="400" src="./profile/t-24.svg" alt="T-24: Every verdict cites the file and line" />
+  </a>
+</p>
 
 <details align="center">
-  <summary>🧠 View Project Details &amp; Metrics</summary>
+  <summary>🧠 View project details &amp; results</summary>
 
   <br/>
 
-  <b>⚡ BandWidth (Autonomous Multi-Agent CI/CD Pipeline)</b><br/>
-  Orchestrated a 5-agent cross-model pipeline (GPT-4o + DeepSeek-V4-Pro) across 6 containerized microservices,
-  autonomously reviewing, testing, fixing, and documenting GitHub PRs via the Band collaboration platform.<br/>
-  Reduced a multi-hour manual review cycle to a ~2-3 minute autonomous loop with 100% reliable agent handoffs.<br/>
-  Built a Flask webhook engine intercepting PR events, executing sandboxed pytest validations, and pushing
-  autonomous fix commits via the GitHub REST API.<br/>
+  <b>💳 Recoup: AI payment recovery agent</b><br/>
+  An LLM works out why a Razorpay checkout failed and picks one action from a fixed menu. Retry limits, cooldowns and stopping rules are enforced in code, and every step lands in an audit log.<br/>
+  <b>Results:</b> 34 of 104 checkouts recovered vs 19 for blind retries, in a paired simulation · 166 LLM calls with 0 fallbacks · replays offline with no API keys<br/>
+  <b>Stack:</b> Python · Pydantic · SQLite · Razorpay API · Next.js<br/>
+  <a href="https://recoup-agent.vercel.app/">Live dashboard</a><br/>
   <br/>
-  <b>Stack:</b> Python · Flask · Docker · Google Cloud · GitHub API · GPT-4o · DeepSeek-V4-Pro · Band AI<br/>
-  <b>Results:</b> ~2-3 min autonomous review cycle · 100% agent handoff reliability · 6-service containerized deployment
-
-  <br/><br/>
-
-  <b>🛡️ SynthRescue (Autonomous AI Triage)</b><br/>
-  Achieved 96.7% precision on an edge-optimized YOLOv8 model by automating bounding-box annotation through
-  a procedural 3D data pipeline (Blender Python API) on ~6,115 synthetic disaster-environment images.<br/>
-  Cut false positives by &gt;56% via negative-sample reinforcement and deployed a low-latency model inference
-  endpoint (FastAPI REST, Docker, Google Cloud) integrating Gemini AI for live drone telemetry processing.<br/>
+  <b>⚡ BandWidth: Multi-agent code review</b><br/>
+  Five agents review, fix, test and document pull requests across six containerized services. They push real fix commits, run pytest in a sandbox, and ask a human when they get stuck.<br/>
+  <b>Results:</b> Fixes pushed to 20 of 30 test PRs with planted bugs · typically under 1 minute to first fix<br/>
+  <b>Stack:</b> Python · Flask · Docker · Google Cloud · GitHub API · GPT-4o · DeepSeek<br/>
+  <a href="https://band-width.vercel.app/">Demo</a><br/>
   <br/>
-  <b>Results:</b> 96.7% Precision · &gt;56% False Positive Reduction · ~4.5s End-to-End Report Generation
-
-  <br/><br/>
-
-  <b>🩺 Modified Double U-Net (Medical Segmentation)</b><br/>
-  Engineered a dual-stacked segmentation network for severe class-imbalanced tumor data, utilizing a combined
-  Cross-Entropy + Multi-Class Dice loss and an Ensemble Encoder fusing VGG-19, DenseNet-121, and Xception.<br/>
-  Integrated Softmax-based Attention Gates to suppress background noise at class boundaries.<br/>
+  <b>🧬 Neuro-Genesis Engine: Self-growing Mixture-of-Experts study</b><br/>
+  A language model that can grow new experts while it trains. Growing did not reduce forgetting, but mixing old data into just 1% of each batch cut it by half.<br/>
+  <b>Results:</b> ~290 training runs · 162 of 162 loss-raising data shifts detected with 0 false alarms · models from 22M to 124M parameters<br/>
+  <b>Stack:</b> PyTorch · ROCm · Hugging Face<br/>
+  <a href="https://neuro-genesis-engine.vercel.app/">Run visualizer</a><br/>
   <br/>
-  <b>Results:</b> ~0.85 Validation F1 · 3-4% F1 lift over single-backbone baselines · ~25% faster training via AMP
-
-  <br/><br/>
-
-  <b>🎮 Ludex (Hybrid Recommender System)</b><br/>
-  Built a hybrid recommendation engine combining collaborative and content-based filtering on large-scale
-  Steam user-game interaction data, with a custom ETL pipeline and multi-tiered cold-start fallback logic.<br/>
-  Applied diversity-aware re-ranking as a post-processing stage to reduce popularity bias.<br/>
+  <b>🍃 InvoLeaf: Efficient vision transformer for plant disease</b><br/>
+  A lighter vision transformer for tomato leaf diseases, also tested on blur, colour shift and real field photos, where it gives up some robustness.<br/>
+  <b>Results:</b> 99.9% lab accuracy, matching ViT-B/16 · 25% fewer parameters · 23% fewer MACs<br/>
+  <b>Stack:</b> PyTorch · Vision Transformers · ROCm<br/>
   <br/>
-  <b>Results:</b> 12-18% Relevance Lift · 20% Increased Catalog Coverage · 100% User-Base Coverage
+  <b>🛡️ SynthRescue: Survivor detection in disaster images</b><br/>
+  A YOLOv8 detector trained on 3,000 synthetic Blender scenes and 3,115 public images, with a dashboard that uses Gemini to turn detections into triage reports.<br/>
+  <b>Results:</b> 96.7% precision · ~74% recall<br/>
+  <b>Stack:</b> PyTorch · YOLOv8 · Blender · Next.js · FastAPI<br/>
+  <a href="https://synthrescue.vercel.app/">Demo</a> · <a href="https://github.com/Jonathan-Jesni/SynthRescue-Engine">Backend</a><br/>
+  <br/>
+  <b>🔐 T-24: Vulnerability triage with code-level proof</b><br/>
+  An LLM only reads the advisory. A rule-based engine traces the code and decides, then drafts the 24-hour and 72-hour reports required by the EU Cyber Resilience Act.<br/>
+  <b>Results:</b> Verdicts cite file and line · 166 tests<br/>
+  <b>Stack:</b> Python · AST call graphs · OpenVEX · IBM Bob 2.0<br/>
+  <a href="https://t-24.vercel.app/dossier/">Demo</a><br/>
+  <br/>
+  <b>🎮 Ludex: Hybrid game recommender</b><br/>
+  Recommends Steam games by combining content-based and collaborative filtering, then re-ranks the results for variety.<br/>
+  <b>Features:</b> Steam sign-in, works from your own Steam library<br/>
+  <b>Stack:</b> Python · Scikit-learn · Implicit ALS · Steam API<br/>
+  <a href="https://github.com/Jonathan-Jesni/Ludex">Code</a> · <a href="https://ludexsite.onrender.com/">Demo (slow to start)</a>
 
 </details>
 
@@ -166,9 +175,9 @@ Open to Junior AI/ML Engineer roles and high-impact internships for 2026/2027.
 <h2 align="center">⚡ Currently</h2>
 
 <p align="center">
-• Contributing to [rf-detr](https://github.com/roboflow/rf-detr), Roboflow's open-source real-time detection model<br/>
-• Exploring RAG pipelines and agent observability<br/>
-• Open to Junior AI/ML Engineer roles and internships, 2026/2027
+• Contributing to <a href="https://github.com/roboflow/rf-detr">RF-DETR</a>, Roboflow's real-time detection library, with three pull requests merged<br/>
+• Exploring RAG and agent observability<br/>
+• Open to AI/ML internships and junior roles
 </p>
 
 ---
@@ -192,5 +201,5 @@ Open to Junior AI/ML Engineer roles and high-impact internships for 2026/2027.
 ---
 
 <p align="center">
-  <code>"I build systems that go past the notebook. Deployed pipelines, real APIs, autonomous agents."</code>
+  <code>"I build systems that go past the notebook, and I measure whether they work."</code>
 </p>
