@@ -77,30 +77,18 @@ Open to AI/ML internships and junior roles.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jonathan-Jesni/Recoup">
-    <img width="400" src="./profile/recoup.svg" alt="Recoup: 34 vs 19 recovered against blind retries (simulated)" />
-  </a>
-  <a href="https://github.com/Jonathan-Jesni/BandWidth">
-    <img width="400" src="./profile/bandwidth.svg" alt="BandWidth: Pushed fixes to 20 of 30 test PRs" />
-  </a>
+  <a href="https://github.com/Jonathan-Jesni/Recoup"><img width="400" src="./profile/recoup.svg" alt="Recoup: 34 vs 19 recovered against blind retries (simulated)" /></a>
+  <a href="https://github.com/Jonathan-Jesni/BandWidth"><img width="400" src="./profile/bandwidth.svg" alt="BandWidth: Pushed fixes to 20 of 30 test PRs" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jonathan-Jesni/neuro-genesis-engine">
-    <img width="400" src="./profile/neuro-genesis.svg" alt="Neuro-Genesis Engine: ~290 training runs · 162/162 shifts detected" />
-  </a>
-  <a href="https://github.com/Jonathan-Jesni/InvoLeaf">
-    <img width="400" src="./profile/involeaf.svg" alt="InvoLeaf: 99.9% lab accuracy · 25% fewer parameters" />
-  </a>
+  <a href="https://github.com/Jonathan-Jesni/neuro-genesis-engine"><img width="400" src="./profile/neuro-genesis.svg" alt="Neuro-Genesis Engine: ~290 training runs · 162/162 shifts detected" /></a>
+  <a href="https://github.com/Jonathan-Jesni/InvoLeaf"><img width="400" src="./profile/involeaf.svg" alt="InvoLeaf: 99.9% lab accuracy · 25% fewer parameters" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jonathan-Jesni/SynthRescue">
-    <img width="400" src="./profile/synthrescue.svg" alt="SynthRescue: 96.7% precision · ~74% recall" />
-  </a>
-  <a href="https://github.com/Jonathan-Jesni/T-24">
-    <img width="400" src="./profile/t-24.svg" alt="T-24: Every verdict cites the file and line" />
-  </a>
+  <a href="https://github.com/Jonathan-Jesni/SynthRescue"><img width="400" src="./profile/synthrescue.svg" alt="SynthRescue: 96.7% precision · ~74% recall" /></a>
+  <a href="https://github.com/Jonathan-Jesni/T-24"><img width="400" src="./profile/t-24.svg" alt="T-24: Every verdict cites the file and line" /></a>
 </p>
 
 <details align="center">
@@ -185,15 +173,9 @@ Open to AI/ML internships and junior roles.
 <h2 align="center">🔗 Connect</h2>
 
 <p align="center">
-  <a href="https://jonathanjesni.com">
-    <img width="48" src="https://jonathanjesni.com/icon.png" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/jonathan-jesni/">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:jonathan.jesni.m@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
-  </a>
+  <a href="https://jonathanjesni.com"><img width="48" src="https://jonathanjesni.com/icon.png" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jonathan-jesni/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:jonathan.jesni.m@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
 </p>
 
 <br/>
