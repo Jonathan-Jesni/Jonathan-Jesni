@@ -1,6 +1,6 @@
 <svg width="400" height="150" viewBox="0 0 400 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
   <title id="t">BandWidth</title>
-  <desc id="d">Five AI agents that review, fix, test and document GitHub pull requests. Pushed fixes to 20 of 30 test PRs</desc>
+  <desc id="d">Five AI agents that review, fix, test and document GitHub pull requests. Typically under 1 min to first fix</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif }
     .h { font-size: 18px; font-weight: 600; fill: #70a5fd }
@@ -12,7 +12,7 @@
   <text class="h" x="25" y="35">BandWidth</text>
   <text class="b" x="25" y="60">Five AI agents that review, fix, test and document</text>
   <text class="b" x="25" y="77">GitHub pull requests.</text>
-  <text class="m" x="25" y="103">Pushed fixes to 20 of 30 test PRs</text>
+  <text class="m" x="25" y="103">Typically under 1 min to first fix</text>
   <circle cx="31" cy="126" r="6" fill="#3572A5"/>
   <text class="s" x="43" y="130">Python</text>
   <text class="s" x="375" y="130" text-anchor="end">Multi-Agent</text>
