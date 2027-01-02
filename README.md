@@ -163,7 +163,7 @@ Open to AI/ML internships and junior roles.
 <h2 align="center">⚡ Currently</h2>
 
 <p align="center">
-• Contributing to <a href="https://github.com/roboflow/rf-detr">RF-DETR</a>, Roboflow's real-time detection library, with three pull requests merged<br/>
+• Contributing to <a href="https://github.com/roboflow/rf-detr">RF-DETR</a> and <a href="https://github.com/arc53/DocsGPT">DocsGPT</a>, with several pull requests merged<br/>
 • Exploring RAG and agent observability<br/>
 • Open to AI/ML internships and junior roles
 </p>
