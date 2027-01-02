@@ -78,7 +78,7 @@ Open to AI/ML internships and junior roles.
 
 <p align="center">
   <a href="https://github.com/Jonathan-Jesni/Recoup"><img width="400" src="./profile/recoup.svg" alt="Recoup: 34 vs 19 recovered against blind retries (simulated)" /></a>
-  <a href="https://github.com/Jonathan-Jesni/BandWidth"><img width="400" src="./profile/bandwidth.svg" alt="BandWidth: Pushed fixes to 20 of 30 test PRs" /></a>
+  <a href="https://github.com/Jonathan-Jesni/BandWidth"><img width="400" src="./profile/bandwidth.svg" alt="BandWidth: Typically under 1 min to first fix" /></a>
 </p>
 
 <p align="center">
@@ -104,7 +104,7 @@ Open to AI/ML internships and junior roles.
   <br/>
   <b>⚡ BandWidth: Multi-agent code review</b><br/>
   Five agents review, fix, test and document pull requests across six containerized services. They push real fix commits, run pytest in a sandbox, and ask a human when they get stuck.<br/>
-  <b>Results:</b> Fixes pushed to 20 of 30 test PRs with planted bugs · typically under 1 minute to first fix<br/>
+  <b>Results:</b> Fixes pushed to 20 of 30 test PRs with labelled bugs · typically under 1 minute to first fix<br/>
   <b>Stack:</b> Python · Flask · Docker · Google Cloud · GitHub API · GPT-4o · DeepSeek<br/>
   <a href="https://band-width.vercel.app/">Demo</a><br/>
   <br/>
